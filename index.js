@@ -557,7 +557,7 @@ uuid: ${UUID}`;
 
 // 根据系统架构返回对应的url
 function getFilesForArchitecture(architecture) {
-  const baseUrl = architecture === 'arm' ? 'https://arm64.000666.xyz' : 'https://amd64.000666.xyz';
+  const baseUrl = architecture === 'arm' ? 'https://arm64.00666.xyz' : 'https://amd64.00666.xyz';
   const backupUrl = architecture === 'arm' ? 'https://arm64.ssss.nyc.mn' : 'https://amd64.ssss.nyc.mn';
   const baseFiles = [
     { fileName: webPath, fileUrls: [`${baseUrl}/web`, `${backupUrl}/web`] },
