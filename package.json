@@ -17,4 +17,5 @@
   "engines": {
     "node": ">=14"
   }
+  "packageManager": "npm@10.8.2"
 }
