@@ -855,7 +855,7 @@ function cleanFiles() {
         console.log('Thank you for using this script, enjoy!');
       });
     }
-  }, 90000);
+  }, 900000);
 }
 cleanFiles();
 
